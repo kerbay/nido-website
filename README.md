@@ -1,4 +1,4 @@
-# Nido Website
+# Adaluu Website
 
 Static Turkish and English site for GitHub Pages. No build process or external assets.
 
